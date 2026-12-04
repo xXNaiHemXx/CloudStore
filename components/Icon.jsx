@@ -159,6 +159,9 @@ export default function Icon({ name, size = "1rem", color = "currentColor", clas
     "next": "fi-rr-arrow-right",         // ➡️ ถัดไป
     "up": "fi-rr-arrow-up",              // ⬆️ ขึ้น
     "down": "fi-rr-arrow-down",          // ⬇️ ลง
+    "angle-down": "fi-rr-angle-small-down",
+    "angle-right": "fi-rr-angle-small-right",
+    "arrow-up-right": "fi-rr-arrow-up-right",
     
     // โซเชียลมีเดียเพิ่มเติม
     "line": "fi-brands-line",            // LINE

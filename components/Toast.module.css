@@ -44,7 +44,7 @@
 
 .toastMessage {
   font-size: 0.85rem;
-  color: #e4e6f0;
+  color: #ededed;
   margin: 0;
   line-height: 1.4;
 }
@@ -173,7 +173,7 @@
 
 .toastProgress {
   background: var(--accent-grad);
-  box-shadow: 0 0 10px rgba(124, 140, 255, 0.9);
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.9);
 }
 
 .toastClose {

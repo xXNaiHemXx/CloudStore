@@ -23,7 +23,7 @@
 }
 
 .glassCard:hover {
-  border-color: rgba(99, 102, 241, 0.1);
+  border-color: rgba(29, 111, 242, 0.1);
   box-shadow: 
     0 12px 48px rgba(0, 0, 0, 0.3),
     inset 0 1px 0 rgba(255, 255, 255, 0.06);
@@ -52,8 +52,8 @@
   height: 80px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid rgba(99, 102, 241, 0.4);
-  box-shadow: 0 0 30px rgba(99, 102, 241, 0.15);
+  border: 3px solid rgba(29, 111, 242, 0.4);
+  box-shadow: 0 0 30px rgba(29, 111, 242, 0.15);
 }
 
 .profileAvatar {
@@ -69,14 +69,14 @@
   position: absolute;
   inset: -4px;
   border-radius: 50%;
-  border: 2px solid rgba(99, 102, 241, 0.1);
+  border: 2px solid rgba(29, 111, 242, 0.1);
   animation: ringPulse 2s ease-in-out infinite;
   z-index: 1;
 }
 
 @keyframes ringPulse {
-  0%, 100% { border-color: rgba(99, 102, 241, 0.1); }
-  50% { border-color: rgba(99, 102, 241, 0.3); }
+  0%, 100% { border-color: rgba(29, 111, 242, 0.1); }
+  50% { border-color: rgba(29, 111, 242, 0.3); }
 }
 
 .avatarStatus {
@@ -87,7 +87,7 @@
   height: 16px;
   border-radius: 50%;
   background: #10b981;
-  border: 2px solid #0a0a0f;
+  border: 2px solid #000000;
 }
 
 .profileInfo {
@@ -98,7 +98,7 @@
 .profileBadge {
   font-size: 0.7rem;
   font-weight: 600;
-  color: #818cf8;
+  color: #60a5fa;
   text-transform: uppercase;
   letter-spacing: 0.1em;
 }
@@ -159,12 +159,12 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.4rem 1rem;
-  background: rgba(99, 102, 241, 0.08);
+  background: rgba(29, 111, 242, 0.08);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(29, 111, 242, 0.15);
   border-radius: 10px;
-  color: #a5b4fc;
+  color: #93c5fd;
   font-size: 0.8rem;
   font-weight: 600;
   text-decoration: none;
@@ -173,7 +173,7 @@
 }
 
 .glassBtn:hover {
-  background: rgba(99, 102, 241, 0.15);
+  background: rgba(29, 111, 242, 0.15);
   transform: translateY(-1px);
 }
 
@@ -205,7 +205,7 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.6rem 1.2rem;
-  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  background: linear-gradient(135deg, #1d6ff2, #1d4ed8);
   border: none;
   border-radius: 10px;
   color: white;
@@ -218,7 +218,7 @@
 
 .glassBtnPrimary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.3);
+  box-shadow: 0 8px 24px rgba(29, 111, 242, 0.3);
 }
 
 .glassBtnDownload {
@@ -228,12 +228,12 @@
   justify-content: center;
   gap: 0.35rem;
   padding: 0.5rem 0.65rem;
-  background: rgba(99, 102, 241, 0.1);
+  background: rgba(29, 111, 242, 0.1);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(29, 111, 242, 0.15);
   border-radius: 8px;
-  color: #a5b4fc;
+  color: #93c5fd;
   font-size: 0.8rem;
   font-weight: 600;
   text-decoration: none;
@@ -241,7 +241,7 @@
 }
 
 .glassBtnDownload:hover {
-  background: rgba(99, 102, 241, 0.2);
+  background: rgba(29, 111, 242, 0.2);
   transform: translateY(-1px);
 }
 
@@ -313,7 +313,7 @@
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, #6366f1, #818cf8);
+  background: linear-gradient(90deg, #1d6ff2, #60a5fa);
   border-radius: 2px;
 }
 
@@ -348,7 +348,7 @@
 }
 
 .productHeader strong {
-  color: #818cf8;
+  color: #60a5fa;
 }
 
 .productGrid {
@@ -370,7 +370,7 @@
 
 .productCard:hover {
   transform: translateY(-4px);
-  border-color: rgba(99, 102, 241, 0.15);
+  border-color: rgba(29, 111, 242, 0.15);
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
 }
 
@@ -430,10 +430,10 @@
   align-items: center;
   gap: 0.2rem;
   padding: 0.1rem 0.4rem;
-  background: rgba(99, 102, 241, 0.08);
+  background: rgba(29, 111, 242, 0.08);
   border-radius: 4px;
   font-size: 0.65rem;
-  color: #a5b4fc;
+  color: #93c5fd;
   font-weight: 600;
 }
 
@@ -526,12 +526,12 @@
 
 .methodCard:hover {
   background: rgba(255, 255, 255, 0.04);
-  border-color: rgba(99, 102, 241, 0.15);
+  border-color: rgba(29, 111, 242, 0.15);
 }
 
 .methodCardActive {
-  border-color: rgba(99, 102, 241, 0.2);
-  background: rgba(99, 102, 241, 0.06);
+  border-color: rgba(29, 111, 242, 0.2);
+  background: rgba(29, 111, 242, 0.06);
 }
 
 .methodCardDisabled {
@@ -636,7 +636,7 @@
 
 .uploadBox:hover {
   background: rgba(255, 255, 255, 0.04);
-  border-color: rgba(99, 102, 241, 0.2);
+  border-color: rgba(29, 111, 242, 0.2);
 }
 
 .uploadBoxActive {
@@ -728,8 +728,8 @@
 }
 
 .amountInput:focus {
-  border-color: #6366f1;
-  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+  border-color: #1d6ff2;
+  box-shadow: 0 0 0 3px rgba(29, 111, 242, 0.1);
 }
 
 .amountInput::placeholder {
@@ -742,7 +742,7 @@
   justify-content: center;
   gap: 0.5rem;
   padding: 0.6rem 1rem;
-  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  background: linear-gradient(135deg, #1d6ff2, #1d4ed8);
   border: none;
   border-radius: 10px;
   color: white;
@@ -757,7 +757,7 @@
 
 .submitBtn:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.3);
+  box-shadow: 0 8px 24px rgba(29, 111, 242, 0.3);
 }
 
 .submitBtn:disabled {
@@ -806,7 +806,7 @@
 }
 
 .historyCard:hover {
-  border-color: rgba(99, 102, 241, 0.1);
+  border-color: rgba(29, 111, 242, 0.1);
 }
 
 .historyHeader {
@@ -856,9 +856,9 @@
 }
 
 .statusDuplicate {
-  background: rgba(139, 92, 246, 0.1);
-  color: #a78bfa;
-  border: 1px solid rgba(139, 92, 246, 0.15);
+  background: rgba(29, 111, 242, 0.1);
+  color: #93c5fd;
+  border: 1px solid rgba(29, 111, 242, 0.15);
 }
 
 .historyBody {
@@ -1006,7 +1006,7 @@
 .emptyTitle {
   font-size: 1rem;
   font-weight: 600;
-  color: #e4e6f0;
+  color: #ededed;
   margin: 0;
 }
 
@@ -1027,8 +1027,8 @@
 .loadingSpinner {
   width: 36px;
   height: 36px;
-  border: 3px solid rgba(99, 102, 241, 0.1);
-  border-top-color: #6366f1;
+  border: 3px solid rgba(29, 111, 242, 0.1);
+  border-top-color: #1d6ff2;
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
@@ -1209,199 +1209,159 @@
   }
 }
 
-/* ===== LIQUID GLASS v2 LAYER ===== (override ด้านบน — พื้นหลังมาจาก components/LiquidBackground) ===== */
+/* ===== DARK FRAME LAYER ===== (ธีมกรอบดำ ตามแบบอ้างอิง — override ด้านบนทั้งหมด) ===== */
 
-.pageContainer {
-  background: transparent;
-}
+.pageContainer { max-width: none; margin: 0; padding: 2rem 32px 1rem; background: transparent; }
 
-.profileHeader {
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  border-radius: 28px;
-  animation: lg-pop 0.9s var(--ease-out) backwards;
-}
+.crumbs { margin-bottom: 1.75rem; }
 
-.profileAvatar {
-  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12), 0 0 0 6px rgba(124, 140, 255, 0.35), 0 18px 40px -12px rgba(124, 140, 255, 0.8);
-  animation: lg-float 6s ease-in-out infinite;
-}
-
-.profileBadge {
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04));
-  backdrop-filter: blur(14px) saturate(180%);
-  -webkit-backdrop-filter: blur(14px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 6px 18px -8px rgba(0, 0, 0, 0.6);
-}
-
-.profileStats {
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  border-radius: 20px;
-}
-
-.profileStatDivider {
-  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.25), transparent);
-}
-
-.tabsNav {
-  padding: 6px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  animation: lg-pop 0.9s var(--ease-out) 0.1s backwards;
-}
-
-.tabBtn {
-  border-radius: 999px;
-  transition: color 0.3s, background 0.45s var(--ease-out), box-shadow 0.45s, transform 0.4s var(--ease-spring);
-}
-
-.tabBtn:hover {
-  transform: translateY(-1px);
-}
-
-.tabBtnActive {
-  color: #fff;
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.06));
-  border-color: rgba(255, 255, 255, 0.22);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 6px 18px -8px rgba(124, 140, 255, 0.9);
-}
-
-.tabContent {
-  animation: lg-pop 0.55s var(--ease-out) backwards;
-}
-
-.glassCard, .productCard, .historyCard, .methodCard, .topupForm, .maintenanceCard, .emptyState, .updateAlert, .topupQrSection {
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  border-radius: var(--lg-radius);
-}
-
-.glassCard:hover, .productCard:hover, .historyCard:hover, .methodCard:hover {
-  background: var(--lg-fill-strong);
-  border-color: var(--lg-edge-strong);
-  box-shadow: var(--lg-shadow-hover);
-}
-
-.productCard {
-  transition: transform 0.5s var(--ease-spring), box-shadow 0.4s, border-color 0.4s, background 0.4s;
-}
-
-.productImage {
-  border-radius: calc(var(--lg-radius) - 6px);
-  overflow: hidden;
-}
-
-.methodCardActive {
-  border-color: rgba(57, 213, 255, 0.6);
-  background: linear-gradient(150deg, rgba(57, 213, 255, 0.16), rgba(124, 140, 255, 0.06));
-  box-shadow: var(--lg-shadow), 0 0 0 4px rgba(57, 213, 255, 0.12), 0 20px 40px -20px rgba(57, 213, 255, 0.8);
-}
-
-.glassBtnPrimary, .submitBtn, .glassBtnDownload {
-  position: relative;
-  overflow: hidden;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  background:
-    linear-gradient(160deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0) 48%),
-    linear-gradient(120deg, #3fb8ff, #7c8cff 45%, #b46cff 80%, #ff6fb5);
-  background-size: 100% 100%, 220% 100%;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.55),
-    inset 0 -6px 14px rgba(40, 20, 120, 0.35),
-    0 14px 34px -12px rgba(124, 140, 255, 0.95);
-  transition: background-position 0.8s var(--ease-out), box-shadow 0.4s var(--ease-out), transform 0.4s var(--ease-spring);
-}
-
-.glassBtnPrimary:hover, .submitBtn:hover:not(:disabled), .glassBtnDownload:hover {
-  background-position: 0 0, 100% 0;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.7),
-    inset 0 -6px 14px rgba(40, 20, 120, 0.3),
-    0 18px 44px -12px rgba(180, 108, 255, 1);
-}
-
-.glassBtn, .glassBtnUpdate {
-  position: relative;
-  overflow: hidden;
-  color: var(--ink);
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  transition: background 0.35s, border-color 0.35s, box-shadow 0.35s, transform 0.4s var(--ease-spring);
-}
-
-.glassBtn:hover, .glassBtnUpdate:hover {
-  background: var(--lg-fill-strong);
-  border-color: var(--lg-edge-strong);
-  box-shadow: var(--lg-shadow-hover);
-}
-
-.submitBtnDisabled, .submitBtn:disabled {
-  filter: grayscale(0.7) brightness(0.8);
+/* การ์ดทั่วไป: ดำ ขอบบาง */
+.glassCard {
+  background: var(--surface-0);
+  border: 1px solid var(--line-strong);
+  border-radius: 24px;
   box-shadow: none;
 }
+.glassCard:hover { border-color: var(--line-strong); box-shadow: none; transform: none; }
+
+/* ---------- header: ชื่อใหญ่ ไม่มีกรอบ ---------- */
+.profileHeader { margin-bottom: 0; padding-bottom: 2.25rem; border-bottom: 1px solid var(--line); }
+.profileHeader .glassCard { padding: 0; background: transparent; border: 0; }
+
+.profileAvatar::before, .avatarRing { display: none; }
+.profileAvatar img { border: 1px solid var(--line-strong); box-shadow: none; }
+.avatarStatus { border-color: #000; }
+
+.profileBadge {
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--ink-mute);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.profileInfo h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+.profileInfo p { color: var(--ink-soft); }
+
+.profileStats { gap: 12px; background: none; border: 0; padding: 0; box-shadow: none; }
+.profileStat {
+  min-width: 150px;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  background: var(--surface-0);
+}
+.profileStat:first-child { border-color: var(--accent-ring); background: linear-gradient(160deg, rgba(29, 111, 242, 0.18), rgba(29, 111, 242, 0.03)); }
+.profileStat span { font-family: var(--font-display); font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.profileStat label { color: var(--ink-soft); font-weight: 600; }
+.profileStatDivider { display: none; }
+
+/* ---------- ปุ่ม ---------- */
+.glassBtn, .glassBtnDanger, .glassBtnPrimary, .glassBtnDownload, .glassBtnUpdate, .submitBtn {
+  border-radius: 999px;
+  box-shadow: none;
+  transform: none;
+  font-weight: 700;
+}
+.glassBtn, .glassBtnDownload {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+}
+.glassBtn:hover, .glassBtnDownload:hover { background: #fff; color: #000; border-color: #fff; transform: none; box-shadow: none; }
+.glassBtnPrimary, .submitBtn { background: #fff; color: #000; border: 1px solid #fff; }
+.glassBtnPrimary:hover, .submitBtn:hover:not(:disabled) { background: #e5e5e5; transform: none; box-shadow: none; }
+.submitBtn:disabled, .submitBtnDisabled { background: var(--surface-3); color: var(--ink-mute); border-color: var(--surface-3); }
+.glassBtnUpdate { background: var(--accent); color: #fff; border: 1px solid var(--accent); }
+.glassBtnUpdate:hover { background: var(--accent-hover); transform: none; box-shadow: none; }
+.glassBtnDanger { background: transparent; border: 1px solid rgba(239, 68, 68, 0.35); }
+
+/* ---------- แท็บแคปซูล ---------- */
+.tabsNav {
+  display: inline-flex;
+  gap: 2px;
+  margin: 2rem 0 1.25rem;
+  padding: 4px;
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  box-shadow: none;
+}
+.tabBtn { padding: 0.6rem 1.2rem; border-radius: 999px; color: var(--ink-soft); background: transparent; }
+.tabBtn:hover { color: var(--ink); background: transparent; }
+.tabBtnActive, .tabBtnActive:hover { background: #e5e5e5; color: #000; box-shadow: none; }
+.tabBtnActive::after { display: none; }
+
+.contentArea .glassCard { padding: 1.5rem; }
+
+/* ---------- สินค้าของฉัน ---------- */
+.productHeader span { color: var(--ink-soft); }
+.productHeader strong { color: var(--ink); }
+
+.productGrid { gap: 14px; }
+.productCard, .historyCard, .methodCard, .maintenanceCard, .maintenanceForm, .topupForm, .topupQrSection {
+  background: var(--surface-0);
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  box-shadow: none;
+}
+.productCard { padding: 12px; }
+.productCard:hover, .historyCard:hover, .methodCard:hover { border-color: rgba(255, 255, 255, 0.24); background: var(--surface-1); transform: none; box-shadow: none; }
+.productImage { border-radius: 14px; overflow: hidden; }
+.productBody { padding: 14px 4px 4px; }
+.productBody h3 { font-family: var(--font-display); font-size: 1.1rem; font-weight: 800; color: var(--ink); }
+.productVersion, .updateBadge {
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid var(--line-strong);
+  color: var(--ink-soft);
+  box-shadow: none;
+  animation: none;
+}
+.updateBadge { color: var(--accent-3); }
+.productFooter { border-top: 1px solid var(--line); padding-top: 12px; }
+
+.updateAlert { border-radius: 18px; background: var(--accent-soft); border: 1px solid var(--accent-ring); box-shadow: none; }
+
+/* ---------- เติมพ้อยท์ ---------- */
+.topupFormTitle { font-family: var(--font-display); font-weight: 800; color: var(--ink); }
+.methodCardActive, .methodCardActive:hover { border-color: var(--accent-ring); background: linear-gradient(160deg, rgba(29, 111, 242, 0.18), rgba(29, 111, 242, 0.03)); }
+.methodName { color: var(--ink); font-weight: 700; }
+.methodDetail { color: var(--ink-mute); }
+.methodLogo { border-radius: 12px; }
 
 .amountInput {
-  color: var(--ink);
-  background: rgba(5, 8, 20, 0.45);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.35), inset 0 -1px 0 rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  transition: border-color 0.3s, box-shadow 0.3s, background 0.3s;
-  border-radius: 14px;
+  border-radius: 999px;
+  background: var(--surface-0);
+  border: 1px solid var(--line-strong);
+  box-shadow: none;
 }
+.amountInput:focus { border-color: rgba(255, 255, 255, 0.3); box-shadow: none; }
 
-.amountInput:focus {
-  outline: none;
-  background: rgba(10, 14, 32, 0.6);
-  border-color: rgba(124, 140, 255, 0.65);
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.3), 0 0 0 4px rgba(124, 140, 255, 0.18), 0 0 24px -4px rgba(57, 213, 255, 0.45);
+.uploadBox { border-radius: 20px; border: 1px dashed var(--line-strong); background: var(--surface-0); }
+.uploadBox:hover, .uploadBoxActive { border-color: var(--accent-ring); background: var(--accent-soft); }
+
+/* ---------- ประวัติ ---------- */
+.historyRef { color: var(--ink); }
+.historyItemLabel { color: var(--ink-mute); }
+.historyItemValue { color: var(--ink); }
+.statusBadge { border-radius: 999px; }
+
+.emptyState { color: var(--ink-mute); }
+.emptyTitle { color: var(--ink); font-family: var(--font-display); font-weight: 800; }
+
+@media (max-width: 768px) {
+  .pageContainer { padding: 1.5rem 16px 1rem; }
+  .tabsNav { display: flex; width: 100%; overflow-x: auto; }
+  .tabBtn { flex: 1; white-space: nowrap; }
 }
-
-.uploadBox {
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
-  border: 1.5px dashed rgba(140, 170, 255, 0.4);
-  transition: border-color 0.3s, background 0.3s, box-shadow 0.3s;
-}
-
-.uploadBox:hover, .uploadBoxActive {
-  border-color: var(--accent-3);
-  background: linear-gradient(150deg, rgba(57, 213, 255, 0.1), rgba(124, 140, 255, 0.04));
-  box-shadow: 0 0 30px -8px rgba(57, 213, 255, 0.6);
-}
-
-.updateBadge {
-  animation: lg-pulse-ring 2s ease-out infinite;
-}
-
-.redeemSuccess {
-  background: linear-gradient(150deg, rgba(52, 227, 164, 0.18), rgba(52, 227, 164, 0.05));
-  border: 1px solid rgba(52, 227, 164, 0.35);
-  animation: lg-pop 0.5s var(--ease-spring) backwards;
-}
-
-.redeemError {
-  background: linear-gradient(150deg, rgba(255, 107, 129, 0.18), rgba(255, 107, 129, 0.05));
-  border: 1px solid rgba(255, 107, 129, 0.35);
-  animation: lg-pop 0.5s var(--ease-spring) backwards;
-}
-

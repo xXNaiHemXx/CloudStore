@@ -58,7 +58,7 @@
 .supportTitle {
   font-size: 2.5rem;
   font-weight: 800;
-  color: #e4e6f0;
+  color: #ededed;
   margin: 0;
 }
 
@@ -88,7 +88,7 @@
   justify-content: center;
   width: 80px;
   height: 80px;
-  background: rgba(99, 102, 241, 0.08);
+  background: rgba(29, 111, 242, 0.08);
   border-radius: 50%;
   margin-bottom: 1rem;
   animation: pulseIcon 2s ease-in-out infinite;
@@ -102,7 +102,7 @@
 .comingSoon h2 {
   font-size: 1.75rem;
   font-weight: 700;
-  color: #e4e6f0;
+  color: #ededed;
   margin: 0 0 0.5rem;
 }
 
@@ -155,12 +155,12 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.6rem 1.5rem;
-  background: rgba(99, 102, 241, 0.08);
+  background: rgba(29, 111, 242, 0.08);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(29, 111, 242, 0.1);
   border-radius: 10px;
-  color: #a5b4fc;
+  color: #93c5fd;
   font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none;
@@ -168,7 +168,7 @@
 }
 
 .btnBack:hover {
-  background: rgba(99, 102, 241, 0.15);
+  background: rgba(29, 111, 242, 0.15);
   transform: translateY(-2px);
 }
 
@@ -193,7 +193,7 @@
 
 .featureCard:hover {
   transform: translateY(-4px);
-  border-color: rgba(99, 102, 241, 0.1);
+  border-color: rgba(29, 111, 242, 0.1);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
 }
 
@@ -232,7 +232,7 @@
 }
 
 .glassCard:hover {
-  border-color: rgba(99, 102, 241, 0.08);
+  border-color: rgba(29, 111, 242, 0.08);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
 }
 
@@ -277,7 +277,7 @@
 
 .contactLink:hover {
   background: rgba(255, 255, 255, 0.04);
-  border-color: rgba(99, 102, 241, 0.15);
+  border-color: rgba(29, 111, 242, 0.15);
 }
 
 /* ---------- RESPONSIVE ---------- */
@@ -375,112 +375,88 @@
   }
 }
 
-/* ===== LIQUID GLASS v2 LAYER ===== (override ด้านบน — พื้นหลังมาจาก components/LiquidBackground) ===== */
+/* ===== DARK FRAME LAYER ===== (ธีมกรอบดำ ตามแบบอ้างอิง — override ด้านบนทั้งหมด) ===== */
 
-.supportPage {
-  background: transparent;
+.supportPage { max-width: none; margin: 0; padding: 0 0 1rem; background: transparent; }
+
+.comingSoon,
+.contactSection {
+  margin: 2rem 32px 0;
 }
 
-.supportHero {
-  background: transparent;
-  border: none;
+.comingSoon {
+  text-align: left;
+  padding: 2rem;
+  background: var(--surface-0);
+  border: 1px solid var(--line-strong);
+  border-radius: 24px;
   box-shadow: none;
 }
 
-.supportHeroContent {
-  animation: lg-pop 0.9s var(--ease-out) backwards;
-}
-
-.supportHeroOrb {
-  display: none;
-}
-
-.supportBadge {
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04));
-  backdrop-filter: blur(14px) saturate(180%);
-  -webkit-backdrop-filter: blur(14px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 6px 18px -8px rgba(0, 0, 0, 0.6);
-  color: #dbe2ff;
-}
-
-.supportTitle {
-  letter-spacing: -0.03em;
-}
-
-.supportTitleAccent {
-  background: var(--accent-grad);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.glassCard, .featureCard, .comingSoon {
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  border-radius: var(--lg-radius);
-}
-
-.glassCard:hover, .featureCard:hover {
-  background: var(--lg-fill-strong);
-  border-color: var(--lg-edge-strong);
-  box-shadow: var(--lg-shadow-hover);
-}
-
 .comingSoonIcon {
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04));
-  backdrop-filter: blur(14px) saturate(180%);
-  -webkit-backdrop-filter: blur(14px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 6px 18px -8px rgba(0, 0, 0, 0.6);
-  animation: lg-float 4s ease-in-out infinite;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--accent);
+  box-shadow: none;
+  animation: none;
 }
+.comingSoonIcon i { color: #fff !important; font-size: 1.3rem !important; }
 
-.btnDiscord {
-  position: relative;
-  overflow: hidden;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  background:
-    linear-gradient(160deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0) 48%),
-    linear-gradient(120deg, #3fb8ff, #7c8cff 45%, #b46cff 80%, #ff6fb5);
-  background-size: 100% 100%, 220% 100%;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.55),
-    inset 0 -6px 14px rgba(40, 20, 120, 0.35),
-    0 14px 34px -12px rgba(124, 140, 255, 0.95);
-  transition: background-position 0.8s var(--ease-out), box-shadow 0.4s var(--ease-out), transform 0.4s var(--ease-spring);
-  border-radius: 999px;
-}
-
-.btnDiscord:hover {
-  background-position: 0 0, 100% 0;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.7),
-    inset 0 -6px 14px rgba(40, 20, 120, 0.3),
-    0 18px 44px -12px rgba(180, 108, 255, 1);
-}
-
-.btnBack, .contactLink {
-  position: relative;
-  overflow: hidden;
+.comingSoon h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
   color: var(--ink);
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  transition: background 0.35s, border-color 0.35s, box-shadow 0.35s, transform 0.4s var(--ease-spring);
+  margin: 0.4rem 0 0.6rem;
+}
+.comingSoon p { color: var(--ink-soft); }
+.comingSoonSub { color: var(--ink-mute) !important; }
+
+.comingSoonActions { justify-content: flex-start; }
+
+.btnDiscord, .btnBack, .contactLink {
+  height: 46px;
+  padding: 0 1.3rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  box-shadow: none;
+  transform: none;
 }
 
-.btnBack:hover, .contactLink:hover {
-  background: var(--lg-fill-strong);
-  border-color: var(--lg-edge-strong);
-  box-shadow: var(--lg-shadow-hover);
-}
+.btnDiscord { background: #fff; color: #000; border: 1px solid #fff; }
+.btnDiscord i { color: #000 !important; }
+.btnDiscord:hover { background: #e5e5e5; box-shadow: none; transform: none; }
 
+.btnBack, .contactLink { background: transparent; color: var(--ink); border: 1px solid var(--line-strong); }
+.btnBack:hover, .contactLink:hover { background: var(--surface-2); border-color: rgba(255, 255, 255, 0.24); transform: none; box-shadow: none; }
+
+.featuresGrid { gap: 12px; margin-top: 2rem; }
+
+.featureCard, .glassCard {
+  text-align: left;
+  background: var(--surface-0);
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  box-shadow: none;
+}
+.featureCard { padding: 1.3rem 1.25rem; }
+.featureCard:first-child { border-color: var(--accent-ring); background: linear-gradient(160deg, rgba(29, 111, 242, 0.18), rgba(29, 111, 242, 0.03)); }
+.featureCard:hover, .glassCard:hover { border-color: rgba(255, 255, 255, 0.24); transform: none; box-shadow: none; }
+.featureCard h4 { font-family: var(--font-display); font-size: 1rem; font-weight: 800; color: var(--ink); margin: 0.8rem 0 0.3rem; }
+.featureCard p { color: var(--ink-mute); font-size: 0.8rem; }
+
+.glassCard { padding: 1.75rem 2rem; }
+.glassCard h3 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; color: var(--ink); justify-content: flex-start; }
+.glassCard p { color: var(--ink-soft); }
+.contactLinks { justify-content: flex-start; }
+
+@media (max-width: 768px) {
+  .comingSoon, .contactSection { margin-left: 16px; margin-right: 16px; }
+  .featuresGrid { grid-template-columns: repeat(2, 1fr); }
+}

@@ -192,7 +192,7 @@ export default function ProductDetail() {
           <div className={styles.errorContainer}>
             <Icon name="error" size="3rem" />
             <h2>{errorState || "ไม่พบสินค้า"}</h2>
-            <Link href="/shop" style={{ color: "#818cf8", textDecoration: "underline" }}>กลับไปหน้าร้านค้า</Link>
+            <Link href="/shop" style={{ color: "#60a5fa", textDecoration: "underline" }}>กลับไปหน้าร้านค้า</Link>
           </div>
         </div>
       </Layout>

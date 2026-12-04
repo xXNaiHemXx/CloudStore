@@ -89,6 +89,20 @@ export default function Shop() {
     <Layout>
       <div className={styles.pageContainer}>
 
+        <header className="ui-page-head">
+          <nav className="ui-crumbs" aria-label="breadcrumb">
+            <Link href="/"><Icon name="home" size="0.75rem" /> หน้าแรก</Link>
+            <Icon name="angle-right" size="0.7rem" />
+            <strong>สินค้า</strong>
+          </nav>
+          <h1 className="ui-page-title">สินค้าทั้งหมด</h1>
+        </header>
+
+        <div className="ui-section-head">
+          <h2 className="ui-section-title">ม็อดคุณภาพ</h2>
+          {!loading && <span className="ui-section-link">{products.length} รายการ</span>}
+        </div>
+
         <div className={styles.toolbar}>
           <div className={styles.searchWrapper}>
             <span className={styles.searchIcon}>

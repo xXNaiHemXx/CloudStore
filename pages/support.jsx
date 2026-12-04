@@ -15,28 +15,22 @@ export default function Support() {
       <div className={styles.supportPage}>
         
         {/* ===== HERO ===== */}
-        <div className={styles.supportHero}>
-          <div className={styles.supportHeroContent}>
-            <div className={styles.supportBadge}>
-              <Icon name="heart" size="0.8rem" color="#f43f5e" />
-              Support Center
-            </div>
-            <h1 className={styles.supportTitle}>
-              ศูนย์ <span className={styles.supportTitleAccent}>ช่วยเหลือ</span>
-            </h1>
-            <p className={styles.supportSubtitle}>
-              ทีมงานของเราพร้อมให้ความช่วยเหลือคุณ
-            </p>
-          </div>
-          <div className={styles.supportHeroOrb}></div>
-        </div>
+        <header className="ui-page-head">
+          <nav className="ui-crumbs" aria-label="breadcrumb">
+            <Link href="/"><Icon name="home" size="0.75rem" /> หน้าแรก</Link>
+            <Icon name="angle-right" size="0.7rem" />
+            <strong>ซัพพอร์ต</strong>
+          </nav>
+          <h1 className="ui-page-title">ศูนย์ช่วยเหลือ</h1>
+          <p>ทีมงานของเราพร้อมให้ความช่วยเหลือคุณ</p>
+        </header>
 
         {/* ===== COMING SOON ===== */}
         <div className={styles.comingSoon}>
           <div className={styles.comingSoonIcon}>
-            <Icon name="settings" size="3rem" color="#6366f1" />
+            <Icon name="settings" size="3rem" color="#3b82f6" />
           </div>
-          <h2>🚧 กำลังจะเปิดให้บริการ</h2>
+          <h2>กำลังจะเปิดให้บริการ</h2>
           <p>
             เรากำลังพัฒนาระบบสนับสนุนเพื่อให้บริการที่ดีที่สุดแก่คุณ
           </p>
@@ -51,7 +45,7 @@ export default function Support() {
               rel="noopener noreferrer"
               className={styles.btnDiscord}
             >
-              <Icon name="discord" size="1rem" color="#818cf8" />
+              <Icon name="discord" size="1rem" color="#60a5fa" />
               Join Discord
             </a>
             <Link href="/" className={styles.btnBack}>
@@ -63,7 +57,7 @@ export default function Support() {
           {/* ===== FEATURES COMING ===== */}
           <div className={styles.featuresGrid}>
             <div className={styles.featureCard}>
-              <Icon name="message" size="1.5rem" color="#6366f1" />
+              <Icon name="message" size="1.5rem" color="#3b82f6" />
               <h4>ระบบตั๋วช่วยเหลือ</h4>
               <p>เปิดตั๋วเพื่อรับความช่วยเหลือจากทีมงาน</p>
             </div>
@@ -78,7 +72,7 @@ export default function Support() {
               <p>คู่มือและคำแนะนำในการใช้งานสินค้า</p>
             </div>
             <div className={styles.featureCard}>
-              <Icon name="users" size="1.5rem" color="#8b5cf6" />
+              <Icon name="users" size="1.5rem" color="#60a5fa" />
               <h4>ทีมงานมืออาชีพ</h4>
               <p>ทีมสนับสนุนที่พร้อมช่วยเหลือคุณ</p>
             </div>
@@ -89,7 +83,7 @@ export default function Support() {
         <div className={styles.contactSection}>
           <div className={styles.glassCard}>
             <h3>
-              <Icon name="mail" size="1rem" color="#818cf8" />
+              <Icon name="mail" size="1rem" color="#60a5fa" />
               ติดต่อเรา
             </h3>
             <p>หากมีข้อสงสัยหรือต้องการความช่วยเหลือ สามารถติดต่อเราได้ที่</p>
@@ -100,14 +94,14 @@ export default function Support() {
                 rel="noopener noreferrer"
                 className={styles.contactLink}
               >
-                <Icon name="discord" size="1rem" color="#818cf8" />
+                <Icon name="discord" size="1rem" color="#60a5fa" />
                 Discord
               </a>
               <a 
                 href="mailto:ets2promodth@gmail.com" 
                 className={styles.contactLink}
               >
-                <Icon name="email" size="1rem" color="#818cf8" />
+                <Icon name="email" size="1rem" color="#60a5fa" />
                 ets2promodth@gmail.com
               </a>
             </div>

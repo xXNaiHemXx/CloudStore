@@ -4,9 +4,9 @@
 
 .homePage {
   min-height: 100vh;
-  background: #0a0a0f;
-  color: #e4e6f0;
-  font-family: 'Noto Sans Thai', 'Urbanist', sans-serif;
+  background: #000000;
+  color: #ededed;
+  font-family: 'Noto Sans Thai', 'Plus Jakarta Sans', sans-serif;
   overflow-x: hidden;
   position: relative;
 }
@@ -29,7 +29,7 @@
   right: -10%;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(29, 111, 242, 0.15) 0%, transparent 70%);
   border-radius: 50%;
   animation: liquidFloat 12s ease-in-out infinite;
   filter: blur(60px);
@@ -41,7 +41,7 @@
   left: -10%;
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, rgba(139, 92, 246, 0.1) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(29, 111, 242, 0.1) 0%, transparent 70%);
   border-radius: 50%;
   animation: liquidFloat 15s ease-in-out infinite reverse;
   filter: blur(60px);
@@ -92,11 +92,11 @@
 }
 
 .glassCard:hover {
-  border-color: rgba(99, 102, 241, 0.2);
+  border-color: rgba(29, 111, 242, 0.2);
   box-shadow: 
     0 12px 48px rgba(0, 0, 0, 0.4),
     inset 0 1px 0 rgba(255, 255, 255, 0.08),
-    0 0 40px rgba(99, 102, 241, 0.05);
+    0 0 40px rgba(29, 111, 242, 0.05);
 }
 
 /* ---------- 1. HERO SECTION ---------- */
@@ -123,16 +123,16 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.3rem 0.8rem;
-  background: rgba(99, 102, 241, 0.12);
+  background: rgba(29, 111, 242, 0.12);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(29, 111, 242, 0.15);
   border-radius: 50px;
   font-size: 0.75rem;
   font-weight: 600;
-  color: #a5b4fc;
+  color: #93c5fd;
   margin-bottom: 1.5rem;
-  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.05);
+  box-shadow: 0 4px 20px rgba(29, 111, 242, 0.05);
 }
 
 .heroTitle {
@@ -140,11 +140,11 @@
   font-weight: 800;
   line-height: 1.1;
   margin: 0 0 0.5rem;
-  color: #e4e6f0;
+  color: #ededed;
 }
 
 .heroTitleAccent {
-  background: linear-gradient(135deg, #6366f1, #818cf8, #a78bfa);
+  background: linear-gradient(135deg, #1d6ff2, #60a5fa, #93c5fd);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -182,7 +182,7 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.7rem 1.5rem;
-  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  background: linear-gradient(135deg, #1d6ff2, #1d4ed8);
   color: white;
   border: none;
   border-radius: 12px;
@@ -191,12 +191,12 @@
   cursor: pointer;
   transition: all 0.3s ease;
   font-family: 'Noto Sans Thai', sans-serif;
-  box-shadow: 0 4px 24px rgba(99, 102, 241, 0.25);
+  box-shadow: 0 4px 24px rgba(29, 111, 242, 0.25);
 }
 
 .btnBrowse:hover {
   transform: translateY(-2px) scale(1.02);
-  box-shadow: 0 8px 32px rgba(99, 102, 241, 0.35);
+  box-shadow: 0 8px 32px rgba(29, 111, 242, 0.35);
 }
 
 .btnBrowse:active {
@@ -347,7 +347,7 @@
 .sectionTitle {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #e4e6f0;
+  color: #ededed;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -391,10 +391,10 @@
 
 .productCard:hover {
   transform: translateY(-6px) scale(1.01);
-  border-color: rgba(99, 102, 241, 0.2);
+  border-color: rgba(29, 111, 242, 0.2);
   box-shadow: 
     0 12px 48px rgba(0, 0, 0, 0.3),
-    0 0 40px rgba(99, 102, 241, 0.05);
+    0 0 40px rgba(29, 111, 242, 0.05);
 }
 
 .productCard::before {
@@ -404,7 +404,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.02), transparent);
+  background: linear-gradient(135deg, rgba(29, 111, 242, 0.02), transparent);
   pointer-events: none;
   border-radius: 16px;
   opacity: 0;
@@ -440,7 +440,7 @@
   width: 100%;
   aspect-ratio: 16/10;
   overflow: hidden;
-  background: rgba(10, 10, 15, 0.6);
+  background: rgba(0, 0, 0, 0.6);
 }
 
 .productImageWrapper img {
@@ -473,7 +473,7 @@
 
 .productTitleTag {
   font-size: 0.75rem;
-  color: rgba(129, 140, 248, 0.8);
+  color: rgba(96, 165, 250, 0.8);
   margin: 0;
 }
 
@@ -551,17 +551,17 @@
 
 .recommendedCard:hover {
   transform: translateY(-4px);
-  border-color: rgba(99, 102, 241, 0.2);
+  border-color: rgba(29, 111, 242, 0.2);
   box-shadow: 
     0 12px 48px rgba(0, 0, 0, 0.3),
-    0 0 40px rgba(99, 102, 241, 0.05);
+    0 0 40px rgba(29, 111, 242, 0.05);
 }
 
 .recommendedImage {
   width: 40%;
   flex-shrink: 0;
   overflow: hidden;
-  background: rgba(10, 10, 15, 0.6);
+  background: rgba(0, 0, 0, 0.6);
 }
 
 .recommendedImage img {
@@ -613,7 +613,7 @@
 
 .recommendedView {
   font-size: 0.75rem;
-  color: rgba(129, 140, 248, 0.8);
+  color: rgba(96, 165, 250, 0.8);
   display: flex;
   align-items: center;
   gap: 0.2rem;
@@ -622,7 +622,7 @@
 
 .recommendedCard:hover .recommendedView {
   gap: 0.4rem;
-  color: #818cf8;
+  color: #60a5fa;
 }
 
 /* ---------- 4. TEAM / LEADERSHIP SECTION - LIQUID GLASS ---------- */
@@ -645,20 +645,20 @@
   gap: 0.4rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #818cf8;
-  background: rgba(99, 102, 241, 0.08);
+  color: #60a5fa;
+  background: rgba(29, 111, 242, 0.08);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   padding: 0.2rem 0.8rem;
   border-radius: 50px;
-  border: 1px solid rgba(99, 102, 241, 0.08);
+  border: 1px solid rgba(29, 111, 242, 0.08);
   margin-bottom: 0.5rem;
 }
 
 .teamTitle {
   font-size: 1.75rem;
   font-weight: 700;
-  color: #e4e6f0;
+  color: #ededed;
   margin: 0;
 }
 
@@ -711,7 +711,7 @@
   border-radius: 20px;
   overflow: hidden;
   min-height: 320px;
-  background: rgba(15, 17, 25, 0.6);
+  background: rgba(10, 10, 10, 0.6);
   backdrop-filter: blur(14px) saturate(1.2);
   -webkit-backdrop-filter: blur(14px) saturate(1.2);
   border: 1px solid rgba(255, 255, 255, 0.06);
@@ -755,7 +755,7 @@
 .teamCardHandle {
   font-size: 0.9rem;
   font-weight: 500;
-  background: linear-gradient(135deg, #6366f1, #818cf8);
+  background: linear-gradient(135deg, #1d6ff2, #60a5fa);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -805,24 +805,24 @@
   align-items: center;
   gap: 0.3rem;
   padding: 0.3rem 0.8rem;
-  background: rgba(99, 102, 241, 0.12);
+  background: rgba(29, 111, 242, 0.12);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(29, 111, 242, 0.15);
   border-radius: 50px;
-  color: #818cf8;
+  color: #60a5fa;
   font-size: 0.8rem;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.3s ease;
   font-family: 'Noto Sans Thai', sans-serif;
-  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.05);
+  box-shadow: 0 4px 16px rgba(29, 111, 242, 0.05);
 }
 
 .teamFollowBtn:hover {
-  background: rgba(99, 102, 241, 0.2);
+  background: rgba(29, 111, 242, 0.2);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.15);
+  box-shadow: 0 8px 24px rgba(29, 111, 242, 0.15);
 }
 
 /* ---------- 5. SKELETON LOADING ---------- */
@@ -1048,242 +1048,309 @@
 
 
 
-/* ===== LIQUID GLASS v2 LAYER ===== (override ด้านบน — พื้นหลังมาจาก components/LiquidBackground) ===== */
+/* ===== DARK FRAME LAYER ===== (ธีมกรอบดำ ตามแบบอ้างอิง — override ด้านบนทั้งหมด) ===== */
 
-.homePage {
-  background: transparent;
+.homePage { background: transparent; }
+.liquidBg, .heroBgOrb1, .heroBgOrb2, .heroBgOrb3, .scrollIndicator { display: none !important; }
+
+/* ---------- hero: หัวข้อใหญ่ชิดซ้าย ---------- */
+.hero {
+  min-height: 0;
+  align-items: stretch;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 3.5rem 32px 2.5rem;
 }
 
-.liquidBg {
-  display: none;
+.heroContent {
+  max-width: none;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--line);
 }
 
 .heroBadge {
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04));
-  backdrop-filter: blur(14px) saturate(180%);
-  -webkit-backdrop-filter: blur(14px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 6px 18px -8px rgba(0, 0, 0, 0.6);
-  color: #dbe2ff;
-  padding: 0.4rem 1rem;
-  font-size: 0.78rem;
-  letter-spacing: 0.02em;
-  animation: lg-pop 0.8s var(--ease-spring) 0.1s backwards;
+  padding: 0;
+  margin-bottom: 1.25rem;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  color: var(--ink-mute);
+  font-size: 0.8rem;
+  font-weight: 600;
+  animation: none;
 }
 
 .heroTitle {
-  font-size: clamp(2.6rem, 7vw, 5rem);
-  line-height: 1.02;
-  letter-spacing: -0.035em;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
   color: var(--ink);
-  text-shadow: 0 10px 40px rgba(124, 140, 255, 0.25);
-  animation: lg-pop 1s var(--ease-out) 0.2s backwards;
 }
 
-.heroTitleAccent, .sectionTitle .gradient {
-  background: var(--accent-grad);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
+.heroTitle br { display: none; }
 
 .heroTitleAccent {
-  filter: drop-shadow(0 6px 24px rgba(124, 140, 255, 0.45));
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: var(--ink);
+  animation: none;
 }
 
-.heroTitleSub, .heroSubtitle {
+.heroTitleSub {
+  margin-left: 0.25em;
+  font-size: inherit;
+  font-weight: 800;
+  color: var(--ink-mute);
+}
+
+.heroSubtitle {
+  max-width: 560px;
+  margin: 1.25rem 0 2rem;
   color: var(--ink-soft);
-  animation: lg-pop 1s var(--ease-out) 0.35s backwards;
+  font-size: 1.05rem;
 }
 
-.heroButtons {
-  animation: lg-pop 1s var(--ease-out) 0.5s backwards;
+.heroButtons { justify-content: flex-start; }
+
+.btnBrowse,
+.btnDiscord {
+  height: 48px;
+  padding: 0 1.4rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  box-shadow: none;
+  transform: none;
+  cursor: pointer;
 }
 
 .btnBrowse {
-  position: relative;
-  overflow: hidden;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  background:
-    linear-gradient(160deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0) 48%),
-    linear-gradient(120deg, #3fb8ff, #7c8cff 45%, #b46cff 80%, #ff6fb5);
-  background-size: 100% 100%, 220% 100%;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.55),
-    inset 0 -6px 14px rgba(40, 20, 120, 0.35),
-    0 14px 34px -12px rgba(124, 140, 255, 0.95);
-  transition: background-position 0.8s var(--ease-out), box-shadow 0.4s var(--ease-out), transform 0.4s var(--ease-spring);
-  border-radius: 999px;
-  padding: 0.85rem 1.8rem;
+  background: #fff;
+  color: #000;
+  border: 1px solid #fff;
 }
-
-.btnBrowse:hover {
-  background-position: 0 0, 100% 0;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.7),
-    inset 0 -6px 14px rgba(40, 20, 120, 0.3),
-    0 18px 44px -12px rgba(180, 108, 255, 1);
-}
+.btnBrowse:hover { background: #e5e5e5; box-shadow: none; transform: none; }
 
 .btnDiscord {
-  position: relative;
-  overflow: hidden;
+  background: transparent;
   color: var(--ink);
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  transition: background 0.35s, border-color 0.35s, box-shadow 0.35s, transform 0.4s var(--ease-spring);
-  border-radius: 999px;
-  padding: 0.85rem 1.8rem;
+  border: 1px solid var(--line-strong);
 }
+.btnDiscord:hover { background: var(--surface-2); border-color: rgba(255, 255, 255, 0.24); box-shadow: none; transform: none; }
 
-.btnDiscord:hover {
-  background: var(--lg-fill-strong);
-  border-color: var(--lg-edge-strong);
-  box-shadow: var(--lg-shadow-hover);
-  color: #fff;
-}
-
+/* stats = การ์ดเลือกแบบแผนราคา */
 .heroStats {
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  border-radius: 26px;
-  animation: lg-pop 1s var(--ease-out) 0.65s backwards;
+  margin-top: 2rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+  animation: none;
+}
+
+.heroStat {
+  align-items: flex-start;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  background: var(--surface-0);
+  text-align: left;
+}
+
+.heroStat:first-child {
+  border-color: var(--accent-ring);
+  background: linear-gradient(160deg, rgba(29, 111, 242, 0.18), rgba(29, 111, 242, 0.04));
 }
 
 .heroStatValue {
-  background: var(--accent-grad);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  font-family: 'Urbanist', sans-serif;
+  font-family: var(--font-display);
+  font-size: 2.2rem;
   font-weight: 800;
+  letter-spacing: -0.03em;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: var(--ink);
 }
 
-.heroStatDivider {
-  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+.heroStatLabel { color: var(--ink-soft); font-size: 0.82rem; font-weight: 600; }
+.heroStatDivider { display: none; }
+
+/* ---------- section ---------- */
+.latestProducts,
+.recommendedSection,
+.teamSection {
+  max-width: none;
+  padding: 2.5rem 32px;
 }
 
-.productCard, .recommendedCard, .glassCard, .teamCardFeatured, .emptyState {
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  border-radius: var(--lg-radius);
-}
-
-.productCard:hover, .recommendedCard:hover, .glassCard:hover {
-  background: var(--lg-fill-strong);
-  border-color: var(--lg-edge-strong);
-  box-shadow: var(--lg-shadow-hover);
-}
-
-.productImageWrapper, .recommendedImage {
-  border-radius: calc(var(--lg-radius) - 6px);
-  margin: 6px 6px 0;
-  overflow: hidden;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
-}
-
-.productImageWrapper img, .recommendedImage img {
-  transition: transform 0.9s var(--ease-out), filter 0.9s var(--ease-out);
-}
-
-.productCard:hover .productImageWrapper img, .recommendedCard:hover .recommendedImage img {
-  transform: scale(1.08);
-  filter: saturate(1.15) brightness(1.05);
-}
-
-.productPrice, .recommendedPrice {
-  background: var(--accent-grad);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  font-weight: 800;
-}
-
-.newBadge, .ownedTag, .verifiedBadge {
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04));
-  backdrop-filter: blur(14px) saturate(180%);
-  -webkit-backdrop-filter: blur(14px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 6px 18px -8px rgba(0, 0, 0, 0.6);
-}
-
-.newBadge {
-  color: #ffe08a;
-  animation: lg-pulse-ring 2.2s ease-out infinite;
-}
-
-.recommendedView, .teamFollowBtn {
-  position: relative;
-  overflow: hidden;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  background:
-    linear-gradient(160deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0) 48%),
-    linear-gradient(120deg, #3fb8ff, #7c8cff 45%, #b46cff 80%, #ff6fb5);
-  background-size: 100% 100%, 220% 100%;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.55),
-    inset 0 -6px 14px rgba(40, 20, 120, 0.35),
-    0 14px 34px -12px rgba(124, 140, 255, 0.95);
-  transition: background-position 0.8s var(--ease-out), box-shadow 0.4s var(--ease-out), transform 0.4s var(--ease-spring);
-  border-radius: 999px;
-}
-
-.teamFollowBtn:hover {
-  background-position: 0 0, 100% 0;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.7),
-    inset 0 -6px 14px rgba(40, 20, 120, 0.3),
-    0 18px 44px -12px rgba(180, 108, 255, 1);
+.sectionHeader,
+.recommendedHeader {
+  align-items: flex-end;
+  margin-bottom: 1.5rem;
 }
 
 .sectionTitle {
-  letter-spacing: -0.02em;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.sectionTitle i { display: none !important; }
+
+.sectionSubtitle {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.sectionSubtitle::after { content: " ↗"; color: var(--ink-soft); }
+
+/* ---------- cards ---------- */
+.productGrid,
+.recommendedGrid {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 14px;
 }
 
+.productCard, .recommendedCard, .glassCard, .teamCardFeatured, .teamCardEmpty, .emptyState,
 .productCardSkeleton, .recommendedCardSkeleton {
-  background: var(--lg-fill);
-  backdrop-filter: var(--lg-blur);
-  -webkit-backdrop-filter: var(--lg-blur);
-  border: 1px solid var(--lg-edge);
-  box-shadow: var(--lg-shadow);
-  border-radius: var(--lg-radius);
-  /* กะพริบด้วย opacity (GPU ทำให้) แทนการเลื่อน background-position
-     ที่ต้องวาดหน้าใหม่ทั้งหน้าทุกเฟรมระหว่างรอโหลดสินค้า */
-  animation: lg-skeleton 1.4s ease-in-out infinite alternate;
-}
-
-.skeletonImage, .skeletonText, .skeletonTitle, .skeletonPrice, .skeletonLine, .skeletonLineShort, .skeletonName, .skeletonPill, .skeletonStat {
-  background: rgba(255, 255, 255, 0.07);
-}
-
-@keyframes lg-skeleton {
-  from { opacity: 0.45; }
-  to { opacity: 0.9; }
-}
-
-.scrollMouse {
-  border-color: rgba(255, 255, 255, 0.35);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 0 20px rgba(124, 140, 255, 0.35);
-}
-
-.productTitleTag {
-  background: transparent;
-  border: none;
+  background: var(--surface-0);
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
   box-shadow: none;
-  padding: 0;
+}
+
+.productCard, .recommendedCard { padding: 12px; }
+
+.productCard::before { display: none; }
+
+.productCard:hover, .recommendedCard:hover, .glassCard:hover {
+  border-color: rgba(255, 255, 255, 0.24);
+  background: var(--surface-1);
+  box-shadow: none;
+  transform: none;
+}
+
+.productImageWrapper, .recommendedImage {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: none;
+  background: var(--surface-2);
+}
+
+.productCard:hover .productImageWrapper img,
+.recommendedCard:hover .recommendedImage img { transform: scale(1.03); }
+
+.productInfo, .recommendedInfo { padding: 14px 6px 6px; }
+
+.productName, .recommendedName {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.productTitleTag, .recommendedDesc {
+  color: var(--ink-mute);
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.productMeta, .recommendedFooter {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.productPrice, .recommendedPrice {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+.productPrice i, .recommendedPrice i { display: none !important; }
+.productPrice::after, .recommendedPrice::after {
+  content: " pts";
+  font-size: 0.78rem;
+  font-weight: 600;
   color: var(--ink-mute);
 }
+
+/* ชิปเล็กแบบ "Forex / Bot" */
+.newBadge, .ownedTag {
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid var(--line-strong);
+  box-shadow: none;
+  color: var(--ink);
+  font-size: 0.66rem;
+  font-weight: 700;
+  animation: none;
+}
+.newBadge i, .ownedTag i { color: var(--accent-3) !important; }
+
+/* ปุ่มขอบโปร่ง "เลือกแพ็กเกจนี้ →" */
+.recommendedView, .teamFollowBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 38px;
+  padding: 0 1rem;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  box-shadow: none;
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  transform: none;
+}
+.recommendedCard:hover .recommendedView,
+.teamFollowBtn:hover { background: #fff; color: #000; border-color: #fff; box-shadow: none; transform: none; }
+
+/* ---------- team ---------- */
+.teamHeader { text-align: left; }
+.teamKick { padding: 0; background: none; border: 0; color: var(--ink-mute); }
+.teamTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.teamCardHandle { background: none; -webkit-text-fill-color: currentColor; color: var(--accent-3); }
+.teamGhostRing { background: var(--surface-2); border-color: var(--line); box-shadow: none; }
+
+/* ---------- skeleton ---------- */
+.skeletonImage, .skeletonText, .skeletonTitle, .skeletonPrice, .skeletonLine, .skeletonLineShort,
+.skeletonName, .skeletonPill, .skeletonStat {
+  background: var(--surface-2);
+  box-shadow: none;
+}
+
+.emptyState { color: var(--ink-mute); }
+
+@media (max-width: 768px) {
+  .hero { padding: 2.25rem 16px 1.5rem; }
+  .heroStats { grid-template-columns: repeat(2, 1fr); }
+  .latestProducts, .recommendedSection, .teamSection { padding: 2rem 16px; }
+}
+
+.recommendedFooter { gap: 8px; flex-wrap: wrap; }
+.recommendedView { white-space: nowrap; }

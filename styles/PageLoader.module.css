@@ -12,8 +12,8 @@
   justify-content: center;
   gap: 2rem;
   background:
-    radial-gradient(800px 600px at 50% 40%, rgba(124, 140, 255, 0.18), transparent 70%),
-    rgba(5, 6, 13, 0.92);
+    radial-gradient(800px 600px at 50% 40%, rgba(59, 130, 246, 0.18), transparent 70%),
+    rgba(0, 0, 0, 0.92);
   /* ไม่ใช้ backdrop-filter / clip-path: พื้นทึบ 92% อยู่แล้ว blur มองไม่เห็น
      และทั้งสองอย่างต้องวาดใหม่ทั้งจอทุกเฟรม ขณะที่หน้าจริงกำลังโหลดอยู่ข้างใต้ */
   transition: opacity 0.7s var(--ease-out);
@@ -58,19 +58,19 @@
   border-radius: 50%;
   background: radial-gradient(circle at 30% 30%, #9fe8ff, var(--accent-3) 45%, var(--accent-1));
   opacity: 0.85;
-  box-shadow: 0 0 40px rgba(57, 213, 255, 0.6);
+  box-shadow: 0 0 40px rgba(96, 165, 250, 0.6);
   animation: orbit 1.6s var(--ease-liquid) infinite;
 }
 
 .orbB {
-  background: radial-gradient(circle at 30% 30%, #e3c8ff, var(--accent-2) 50%, var(--accent-1));
-  box-shadow: 0 0 40px rgba(180, 108, 255, 0.6);
+  background: radial-gradient(circle at 30% 30%, #dbeafe, var(--accent-2) 50%, var(--accent-1));
+  box-shadow: 0 0 40px rgba(29, 111, 242, 0.6);
   animation-delay: -0.53s;
 }
 
 .orbC {
-  background: radial-gradient(circle at 30% 30%, #ffd0e8, var(--accent-4) 50%, var(--accent-2));
-  box-shadow: 0 0 40px rgba(255, 111, 181, 0.5);
+  background: radial-gradient(circle at 30% 30%, #dbeafe, var(--accent-4) 50%, var(--accent-2));
+  box-shadow: 0 0 40px rgba(96, 165, 250, 0.5);
   animation-delay: -1.06s;
 }
 
@@ -93,7 +93,7 @@
   border: 1px solid rgba(255, 255, 255, 0.35);
   box-shadow:
     inset 0 2px 1px rgba(255, 255, 255, 0.55),
-    inset 0 -8px 20px rgba(124, 140, 255, 0.25),
+    inset 0 -8px 20px rgba(59, 130, 246, 0.25),
     0 20px 50px -10px rgba(0, 0, 0, 0.6);
   animation: lensIn 0.9s var(--ease-spring) both;
 }
@@ -126,7 +126,7 @@
 .textContainer {
   display: flex;
   align-items: baseline;
-  font-family: 'Urbanist', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: clamp(2.2rem, 6vw, 3.4rem);
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -175,7 +175,7 @@
   border-radius: inherit;
   background: var(--accent-grad);
   background-size: 200% 100%;
-  box-shadow: 0 0 12px rgba(124, 140, 255, 0.8);
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.8);
   animation: fill 1.4s var(--ease-out) forwards;
   transform-origin: left;
   transform: scaleX(0);

@@ -1,6 +1,7 @@
 import Head from "next/head";
 import Layout from "../components/Layout";
 import styles from "../styles/Legal.module.css";
+import Link from "next/link";
 import Icon from "../components/Icon";
 import { useState } from "react";
 
@@ -17,28 +18,17 @@ export default function Legal() {
       <div className={styles.legalPage}>
         
         {/* ===== HERO ===== */}
-        <div className={styles.legalHero}>
-          <div className={styles.legalHeroContent}>
-            <div className={styles.legalBadge}>
-              <Icon name="file" size="0.8rem" color="#818cf8" />
-              {activeTab === "terms" ? "ข้อกำหนด" : "นโยบาย"}
-            </div>
-            <h1 className={styles.legalTitle}>
-              {activeTab === "terms" ? (
-                <>ข้อกำหนด <span className={styles.legalTitleAccent}>การให้บริการ</span></>
-              ) : (
-                <>นโยบาย <span className={styles.legalTitleAccent}>ความเป็นส่วนตัว</span></>
-              )}
-            </h1>
-            <p className={styles.legalSubtitle}>
-              {activeTab === "terms" 
-                ? "ปรับปรุงล่าสุด: 10 สิงหาคม 2569"
-                : "ปรับปรุงล่าสุด: 10 สิงหาคม 2569"
-              }
-            </p>
-          </div>
-          <div className={styles.legalHeroOrb}></div>
-        </div>
+        <header className="ui-page-head">
+          <nav className="ui-crumbs" aria-label="breadcrumb">
+            <Link href="/"><Icon name="home" size="0.75rem" /> หน้าแรก</Link>
+            <Icon name="angle-right" size="0.7rem" />
+            <strong>{activeTab === "terms" ? "ข้อกำหนด" : "นโยบาย"}</strong>
+          </nav>
+          <h1 className="ui-page-title">
+            {activeTab === "terms" ? "ข้อกำหนดการให้บริการ" : "นโยบายความเป็นส่วนตัว"}
+          </h1>
+          <p>ปรับปรุงล่าสุด: 10 สิงหาคม 2569</p>
+        </header>
 
         {/* ===== TABS ===== */}
         <div className={styles.legalTabs}>
@@ -68,7 +58,7 @@ export default function Legal() {
               {/* ข้อ 1 - คำนิยาม */}
               <div className={styles.glassCard}>
                 <h2>
-                  <Icon name="book" size="1rem" color="#6366f1" />
+                  <Icon name="book" size="1rem" color="#3b82f6" />
                   1. คำนิยาม
                 </h2>
                 <ul>
@@ -77,7 +67,7 @@ export default function Legal() {
                     <strong>"ผู้ขาย" / "เรา" / "xCloud Studio":</strong> ผู้ให้บริการเว็บไซต์และเจ้าของลิขสิทธิ์โมเดลและม็อด
                   </li>
                   <li>
-                    <Icon name="user" size="0.7rem" color="#6366f1" />
+                    <Icon name="user" size="0.7rem" color="#3b82f6" />
                     <strong>"ผู้ซื้อ" / "คุณ":</strong> ผู้ใช้งานที่ลงทะเบียนเข้าใช้และ/หรือซื้อสินค้าจากเรา
                   </li>
                   <li>
@@ -105,7 +95,7 @@ export default function Legal() {
               {/* ข้อ 3 - บัญชีผู้ใช้ */}
               <div className={styles.glassCard}>
                 <h2>
-                  <Icon name="user" size="1rem" color="#6366f1" />
+                  <Icon name="user" size="1rem" color="#3b82f6" />
                   3. บัญชีผู้ใช้
                 </h2>
                 <p>
@@ -146,7 +136,7 @@ export default function Legal() {
               {/* ข้อ 5 - สิทธิ์การใช้งาน - ปรับให้เข้ากับ MOD ETS2 */}
               <div className={styles.glassCard}>
                 <h2>
-                  <Icon name="lock" size="1rem" color="#6366f1" />
+                  <Icon name="lock" size="1rem" color="#3b82f6" />
                   5. สิทธิ์การใช้งานโมเดลและม็อด (License)
                 </h2>
                 <p>
@@ -293,7 +283,7 @@ export default function Legal() {
               {/* ข้อ 11 - ติดต่อเรา */}
               <div className={styles.glassCard}>
                 <h2>
-                  <Icon name="mail" size="1rem" color="#818cf8" />
+                  <Icon name="mail" size="1rem" color="#60a5fa" />
                   11. ติดต่อเรา
                 </h2>
                 <p>
@@ -306,7 +296,7 @@ export default function Legal() {
                     rel="noopener noreferrer"
                     className={styles.contactLink}
                   >
-                    <Icon name="discord" size="0.8rem" color="#818cf8" />
+                    <Icon name="discord" size="0.8rem" color="#60a5fa" />
                     Join Discord
                   </a>
                 </div>
@@ -332,12 +322,12 @@ export default function Legal() {
               {/* ข้อ 1 - ข้อมูลที่เก็บ */}
               <div className={styles.glassCard}>
                 <h2>
-                  <Icon name="database" size="1rem" color="#6366f1" />
+                  <Icon name="database" size="1rem" color="#3b82f6" />
                   1. ข้อมูลที่เราเก็บรวบรวม
                 </h2>
                 <ul>
                   <li>
-                    <Icon name="user" size="0.7rem" color="#6366f1" />
+                    <Icon name="user" size="0.7rem" color="#3b82f6" />
                     <strong>ข้อมูลบัญชี Discord:</strong> Discord ID, ชื่อผู้ใช้ (username), ชื่อที่แสดง, อีเมล และรูปโปรไฟล์ (avatar)
                   </li>
                   <li>
@@ -387,7 +377,7 @@ export default function Legal() {
               {/* ข้อ 4 - การเปิดเผยข้อมูล */}
               <div className={styles.glassCard}>
                 <h2>
-                  <Icon name="share" size="1rem" color="#8b5cf6" />
+                  <Icon name="share" size="1rem" color="#60a5fa" />
                   4. การเปิดเผยข้อมูลแก่บุคคลภายนอก
                 </h2>
                 <p>
@@ -409,7 +399,7 @@ export default function Legal() {
               {/* ข้อ 6 - ติดต่อเรา */}
               <div className={styles.glassCard}>
                 <h2>
-                  <Icon name="mail" size="1rem" color="#818cf8" />
+                  <Icon name="mail" size="1rem" color="#60a5fa" />
                   6. ติดต่อเรา
                 </h2>
                 <p>
@@ -422,7 +412,7 @@ export default function Legal() {
                     rel="noopener noreferrer"
                     className={styles.contactLink}
                   >
-                    <Icon name="discord" size="0.8rem" color="#818cf8" />
+                    <Icon name="discord" size="0.8rem" color="#60a5fa" />
                     Join Discord
                   </a>
                 </div>

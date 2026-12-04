@@ -5,6 +5,7 @@ import { useState, useEffect, useRef, useLayoutEffect } from "react";
 import Head from "next/head";
 import styles from "../styles/Layout.module.css";
 import Icon from "./Icon";
+import { useUser } from "../context/UserContext";
 
 const NAV = [
   { href: "/", label: "Main", icon: "home" },
@@ -17,6 +18,7 @@ const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayout
 
 export default function Layout({ children }) {
   const { data: session } = useSession();
+  const { userPoints } = useUser() || {};
   const router = useRouter();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -81,6 +83,8 @@ export default function Layout({ children }) {
     resetIndicator();
     const frame = requestAnimationFrame(() => setIndicatorInstant(false));
     window.addEventListener("resize", resetIndicator);
+    // ฟอนต์เว็บโหลดเสร็จทีหลัง ความกว้างเมนูเปลี่ยน จึงวัดตำแหน่งแคปซูลใหม่อีกรอบ
+    document.fonts?.ready.then(resetIndicator);
     return () => {
       cancelAnimationFrame(frame);
       window.removeEventListener("resize", resetIndicator);
@@ -95,6 +99,7 @@ export default function Layout({ children }) {
       </Head>
 
       <div className={styles.layout}>
+       <div className={styles.shell}>
         <header className={`${styles.header} ${scrolled ? styles.headerScrolled : ""} ${hidden && !mobileMenuOpen ? styles.headerHidden : ""}`}>
           <div className={styles.headerWrap}>
             <Link href="/" className={styles.brand}>
@@ -131,12 +136,20 @@ export default function Layout({ children }) {
                 onMouseEnter={(e) => moveIndicatorTo(e.currentTarget)}
                 className={`${styles.navLink} ${styles.navLinkDiscord}`}
               >
-                <Icon name="discord" size="0.9rem" color="#818cf8" />
+                <Icon name="discord" size="0.9rem" color="#60a5fa" />
                 <span>Discord</span>
               </a>
             </nav>
 
             <div className={styles.navCta}>
+              <div className={styles.toolsPill}>
+                <a href="https://discord.gg/ntGypaUBNG" target="_blank" rel="noopener noreferrer" aria-label="Discord" className={styles.toolBtn}>
+                  <Icon name="discord" size="0.95rem" />
+                </a>
+                <Link href="/support" aria-label="Support" className={styles.toolBtn}>
+                  <Icon name="help" size="0.95rem" />
+                </Link>
+              </div>
               {session ? (
                 <Link href="/profile" className={styles.userBtn}>
                   <span className={styles.userAvatarRing}>
@@ -147,7 +160,11 @@ export default function Layout({ children }) {
                       onError={(e) => { e.target.src = "/images/profile.png"; }}
                     />
                   </span>
-                  <span className={styles.userName}>{session.user.name}</span>
+                  <span className={styles.userMeta}>
+                    <span className={styles.userName}>{session.user.name}</span>
+                    <span className={styles.userSub}>Points: {Number(userPoints || 0).toLocaleString()}</span>
+                  </span>
+                  <Icon name="angle-down" size="0.7rem" />
                 </Link>
               ) : (
                 <button onClick={() => signIn("discord")} className={styles.loginBtn}>
@@ -194,7 +211,7 @@ export default function Layout({ children }) {
               style={{ transitionDelay: mobileMenuOpen ? `${80 + NAV.length * 50}ms` : "0ms" }}
               className={styles.mobileNavLink}
             >
-              <Icon name="discord" size="1rem" color="#818cf8" />
+              <Icon name="discord" size="1rem" color="#60a5fa" />
               <span>Discord</span>
             </a>
             {session ? (
@@ -236,7 +253,7 @@ export default function Layout({ children }) {
                   <Icon name="youtube" size="1.15rem" color="#ff4d4d" />
                 </a>
                 <a href="https://discord.gg/ntGypaUBNG" target="_blank" rel="noopener noreferrer" aria-label="Discord" className={styles.footerSocialLink}>
-                  <Icon name="discord" size="1.15rem" color="#818cf8" />
+                  <Icon name="discord" size="1.15rem" color="#60a5fa" />
                 </a>
                 <a href="https://github.com/xcloudstudio" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={styles.footerSocialLink}>
                   <Icon name="github" size="1.15rem" color="#cbd5e1" />
@@ -255,6 +272,7 @@ export default function Layout({ children }) {
             </div>
           </div>
         </footer>
+       </div>
       </div>
     </>
   );

@@ -611,7 +611,7 @@ function VersionUpdateModal({ product, onClose, onUpdated }) {
               <div className={styles.modalRowRight}>
                 <div className={styles.modalInputGroup}>
                   <span className={styles.modalInputGroupAddon}>
-                    <Icon name="version" size="0.8rem" color="#818cf8" />
+                    <Icon name="version" size="0.8rem" color="#60a5fa" />
                   </span>
                   <input 
                     type="text" 
@@ -961,16 +961,16 @@ export default function Admin({ serverAdminRole = null }) {
   );
   // ==================== TABS ====================
   const tabs = [
-    { key: "dashboard", label: "Dashboard", icon: "dashboard", color: "#6366f1" },
+    { key: "dashboard", label: "Dashboard", icon: "dashboard", color: "#3b82f6" },
     { key: "orders", label: "Orders", icon: "order", color: "#f59e0b" },
     { key: "products", label: "Products", icon: "product", color: "#10b981" },
     { key: "topups", label: "Topups", icon: "money", color: "#3b82f6" },
-    { key: "uploads", label: "Uploads", icon: "upload", color: "#8b5cf6" },
+    { key: "uploads", label: "Uploads", icon: "upload", color: "#60a5fa" },
     { key: "r2", label: "R2 Files", icon: "cloud", color: "#06b6d4" },
     { key: "logs", label: "Logs", icon: "history", color: "#f43f5e" },
     { key: "coupons", label: "Coupons", icon: "ticket", color: "#ec4899" },
     { key: "users", label: "Users", icon: "users", color: "#14b8a6" },
-    { key: "admins", label: "Admins", icon: "role", color: "#8b5cf6" },
+    { key: "admins", label: "Admins", icon: "role", color: "#60a5fa" },
   ];
 
   // ==================== AUTH CHECK ====================
@@ -1533,7 +1533,7 @@ useEffect(() => {
 
               {/* Stats Grid - Premium Cards */}
               <div className={styles.statsGridPremium}>
-                <div className={styles.statCardPremium} style={{ '--accent': '#6366f1' }}>
+                <div className={styles.statCardPremium} style={{ '--accent': '#3b82f6' }}>
                   <div className={styles.statCardIcon}>
                     <Icon name="product" size="1.5rem" />
                   </div>
@@ -1617,7 +1617,7 @@ useEffect(() => {
                             {log.type === 'login' && <Icon name="login" size="0.8rem" color="#f59e0b" />}
                             {log.type === 'product_add' && <Icon name="add" size="0.8rem" color="#10b981" />}
                             {log.type === 'error' && <Icon name="error" size="0.8rem" color="#ef4444" />}
-                            {!['purchase', 'topup', 'login', 'product_add', 'error'].includes(log.type) && <Icon name="bell" size="0.8rem" color="#6366f1" />}
+                            {!['purchase', 'topup', 'login', 'product_add', 'error'].includes(log.type) && <Icon name="bell" size="0.8rem" color="#3b82f6" />}
                           </div>
                           <div className={styles.activityContent}>
                             <p className={styles.activityText}>{log.title}</p>
@@ -1649,8 +1649,8 @@ useEffect(() => {
                   </div>
                   <div className={styles.quickActionsGridPremium}>
                     {[
-                      { icon: "add", label: "Add Product", color: "#6366f1", bg: "rgba(99,102,241,0.15)", action: () => { setActiveTab("products"); setEditingItem(null); setShowModal(true); } },
-                      { icon: "upload", label: "Upload Files", color: "#8b5cf6", bg: "rgba(139,92,246,0.15)", action: () => setActiveTab("uploads") },
+                      { icon: "add", label: "Add Product", color: "#3b82f6", bg: "rgba(99,102,241,0.15)", action: () => { setActiveTab("products"); setEditingItem(null); setShowModal(true); } },
+                      { icon: "upload", label: "Upload Files", color: "#60a5fa", bg: "rgba(139,92,246,0.15)", action: () => setActiveTab("uploads") },
                       { icon: "ticket", label: "Create Coupon", color: "#ec4899", bg: "rgba(236,72,153,0.15)", action: () => { setActiveTab("coupons"); setEditingCoupon(null); setCouponForm({ code: '', description: '', discountType: 'percentage', discountValue: '', minPurchase: 0, maxUsage: 0, expiresAt: '', productRestriction: 'all', allowedProductIds: [] }); setShowCouponModal(true); } },
                       { icon: "users", label: "Manage Users", color: "#14b8a6", bg: "rgba(20,184,166,0.15)", action: () => setActiveTab("users") },
                       { icon: "order", label: "View Orders", color: "#f59e0b", bg: "rgba(245,158,11,0.15)", action: () => setActiveTab("orders") },
@@ -1817,7 +1817,7 @@ useEffect(() => {
                   </div>
                 </div>
 
-                <div className={styles.ordersStatCard} style={{ '--accent': '#8b5cf6' }}>
+                <div className={styles.ordersStatCard} style={{ '--accent': '#60a5fa' }}>
                   <div className={styles.ordersStatIcon}>
                     <Icon name="users" size="1.2rem" />
                   </div>
@@ -1827,7 +1827,7 @@ useEffect(() => {
                     </span>
                     <span className={styles.ordersStatLabel}>Unique Buyers</span>
                   </div>
-                  <div className={styles.ordersStatTrend} style={{ background: 'rgba(139,92,246,0.1)', color: '#a78bfa' }}>
+                  <div className={styles.ordersStatTrend} style={{ background: 'rgba(139,92,246,0.1)', color: '#93c5fd' }}>
                     <Icon name="user" size="0.7rem" />
                     <span>Active</span>
                   </div>
@@ -2112,7 +2112,7 @@ useEffect(() => {
                         {/* Role IDs */}
                         {item.discordRoleIds?.length > 0 && (
                           <div className={styles.productCardRoles}>
-                            <Icon name="role" size="0.6rem" color="#a78bfa" />
+                            <Icon name="role" size="0.6rem" color="#93c5fd" />
                             {item.discordRoleIds.slice(0, 2).map((role, i) => (
                               <span key={i} className={styles.productCardRoleTag}>
                                 {role.slice(0, 8)}...
@@ -2264,7 +2264,7 @@ useEffect(() => {
                   </div>
                 </div>
 
-                <div className={styles.topupsStatCard} style={{ '--accent': '#8b5cf6' }}>
+                <div className={styles.topupsStatCard} style={{ '--accent': '#60a5fa' }}>
                   <div className={styles.topupsStatIcon}>
                     <Icon name="users" size="1.2rem" />
                   </div>
@@ -2274,7 +2274,7 @@ useEffect(() => {
                     </span>
                     <span className={styles.topupsStatLabel}>Unique Users</span>
                   </div>
-                  <div className={styles.topupsStatTrend} style={{ background: 'rgba(139,92,246,0.1)', color: '#a78bfa' }}>
+                  <div className={styles.topupsStatTrend} style={{ background: 'rgba(139,92,246,0.1)', color: '#93c5fd' }}>
                     <Icon name="user" size="0.7rem" />
                     <span>Active</span>
                   </div>
@@ -2646,7 +2646,7 @@ useEffect(() => {
             <div className={styles.usersHeader}>
               <div className={styles.usersHeaderLeft}>
                 <h2 className={styles.usersTitle}>
-                  <Icon name="users" size="1.2rem" color="#6366f1" />
+                  <Icon name="users" size="1.2rem" color="#3b82f6" />
                   User Management
                 </h2>
                 <span className={styles.usersCount}>
@@ -2752,7 +2752,7 @@ useEffect(() => {
                           {user.points?.toLocaleString() || 0} Points
                         </span>
                         <span className={styles.userCardPurchases}>
-                          <Icon name="cart" size="0.7rem" color="#6366f1" />
+                          <Icon name="cart" size="0.7rem" color="#3b82f6" />
                           {user.purchasedCount || 0} items
                         </span>
                       </div>
@@ -2845,7 +2845,7 @@ useEffect(() => {
                       </div>
                     </div>
                     <div className={styles.userModalStatCardPremium}>
-                      <div className={styles.userModalStatIcon} style={{ background: 'rgba(99,102,241,0.15)', color: '#6366f1' }}>
+                      <div className={styles.userModalStatIcon} style={{ background: 'rgba(99,102,241,0.15)', color: '#3b82f6' }}>
                         <Icon name="cart" size="1.2rem" />
                       </div>
                       <div>
@@ -2865,7 +2865,7 @@ useEffect(() => {
                       </div>
                     </div>
                     <div className={styles.userModalStatCardPremium}>
-                      <div className={styles.userModalStatIcon} style={{ background: 'rgba(139,92,246,0.15)', color: '#8b5cf6' }}>
+                      <div className={styles.userModalStatIcon} style={{ background: 'rgba(139,92,246,0.15)', color: '#60a5fa' }}>
                         <Icon name="trophy" size="1.2rem" />
                       </div>
                       <div>
@@ -2882,7 +2882,7 @@ useEffect(() => {
                   {/* Manage Points - Premium */}
                   <div className={styles.userModalSection}>
                     <h3 className={styles.userModalSectionTitle}>
-                      <Icon name="settings" size="0.8rem" color="#818cf8" />
+                      <Icon name="settings" size="0.8rem" color="#60a5fa" />
                       Manage Points
                     </h3>
                     <div className={styles.userModalPointFormPremium}>

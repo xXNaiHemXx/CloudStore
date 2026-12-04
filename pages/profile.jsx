@@ -393,7 +393,7 @@ const copyToClipboard = async (text) => {
       <Layout>
         <div className={styles.pageContainer}>
           <div className={styles.glassCard}>
-            <Icon name="lock" size="3rem" color="#6366f1" />
+            <Icon name="lock" size="3rem" color="#3b82f6" />
             <h2>กรุณาเข้าสู่ระบบ</h2>
             <Link href="/">กลับไปหน้าหลัก</Link>
           </div>
@@ -406,7 +406,13 @@ const copyToClipboard = async (text) => {
     <Layout>
       <div className={styles.pageContainer}>
         
-        {/* ===== PROFILE HEADER - LIQUID GLASS ===== */}
+        <nav className={`ui-crumbs ${styles.crumbs}`} aria-label="breadcrumb">
+          <Link href="/"><Icon name="home" size="0.75rem" /> หน้าแรก</Link>
+          <Icon name="angle-right" size="0.7rem" />
+          <strong>บัญชีของฉัน</strong>
+        </nav>
+
+        {/* ===== PROFILE HEADER ===== */}
         <div className={styles.profileHeader}>
           <div className={styles.glassCard}>
             <div className={styles.profileContent}>
@@ -427,7 +433,7 @@ const copyToClipboard = async (text) => {
                   </div>
                   <div className={styles.profileStatDivider}></div>
                   <div className={styles.profileStat}>
-                    <Icon name="product" size="1.2rem" color="#6366f1" />
+                    <Icon name="product" size="1.2rem" color="#3b82f6" />
                     <span>{myProducts?.length || 0}</span>
                     <label>Products</label>
                   </div>
